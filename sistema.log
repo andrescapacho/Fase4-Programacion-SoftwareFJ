@@ -1,0 +1,11 @@
+2026-11-27 21:02:02,800 - INFO - Cliente creado: Cliente [C01]: Laura Gómez | Correo: laura@correo.com
+2026-11-27 21:02:02,800 - ERROR - Op 2 Error controlado: El correo 'pedrocorreo.com' no tiene un formato válido.
+2026-11-27 21:02:02,801 - INFO - Cliente creado: Cliente [C03]: Carlos Ruiz | Correo: carlos@empresa.co
+2026-11-27 21:02:02,802 - ERROR - Op 5 Error controlado: La tarifa por hora debe ser mayor a 0.
+2026-11-27 21:02:02,806 - INFO - Reserva R01 CONFIRMADA para Laura Gómez. Total: $163500.0
+2026-11-27 21:02:02,806 - INFO - Intento de procesamiento finalizado para reserva R01 (Estado actual: CONFIRMADA).
+2026-11-27 21:02:02,807 - ERROR - Op 8 Error controlado: El servicio 'Proyector 4K' no está disponible actualmente.
+2026-11-27 21:02:02,810 - ERROR - Fallo al procesar reserva R03: La asesoría mínima es de 0.5 horas (30 minutos).
+2026-11-27 21:02:02,810 - INFO - Intento de procesamiento finalizado para reserva R03 (Estado actual: PENDIENTE).
+2026-11-27 21:02:02,811 - INFO - Reserva R01 CANCELADA correctamente.
+2026-11-27 21:02:02,811 - ERROR - Op 10b Error controlado: La reserva R01 ya se encuentra cancelada.
